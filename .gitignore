@@ -1,0 +1,36 @@
+# Local secrets and credentials
+.env*
+secrets.h
+*.key
+*.pem
+
+# Bruce's device config often stores Wi-Fi credentials
+bruce.conf
+
+# PlatformIO / firmware build output
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+
+# RF, IR, NFC, and packet capture dumps.
+# Patterns below apply only to untracked files. A dump already in the
+# index stays tracked; to start tracking one sample on purpose:
+#   git add -f path/to/sample.sub
+*.sub
+*.ir
+*.rfid
+*.nfc
+*.pcap
+*.pcapng
+
+# macOS
+.DS_Store
+
+# Editor directories and backup files
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
